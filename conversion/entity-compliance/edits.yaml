@@ -1,0 +1,36 @@
+edits:
+  - op: replace
+    file: "SKILL.md"
+    find: "~/.claude/plugins/config/claude-for-legal/corporate-legal/CLAUDE.md"
+    with: "the firm's house settings"
+    count: 8
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "~/.claude/plugins/config/claude-for-legal/corporate-legal/entities/compliance-tracker.yaml"
+    with: "the firm's compliance tracker"
+    count: 3
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "CLAUDE.md"
+    with: "the firm's house settings"
+    count: 1
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "/corporate-legal:"
+    with: "/"
+    count: 7
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "1. Load `the firm's house settings` → `## Entity Management` (entity table, jurisdictions, registered agent).\n2. Route to the correct mode below based on flag:\n   - No flag or `--init`: Mode 1 — initialize tracker from entity table\n   - `--report`: Mode 2 — surface upcoming deadlines and overdue items\n   - `--update`: Mode 3a (manual) or 3b (--from-report upload) — update status\n   - `--sweep`: Mode 3c — walk through unknown/overdue items one by one\n   - `--audit`: Mode 4 — full health audit\n   - `--export`: Mode 5 — produce CSV or table export\n3. Read/write `the firm's compliance tracker`.\n4. After any update: show summary of changes and next action."
+    with: "Agree the entity table first: the entities, their jurisdictions and the registered agent. If the firm has none recorded, ask for it.\n\nThen route by what the lawyer asks for: initialise the tracker from the entity table; report the deadlines falling due and what is overdue; update a status; sweep the unknown or overdue items one by one; run a full health audit; or export as a table. After any update, show a summary of changes and the next action."
+    count: 1
+    reason: "Claude Code command preamble replaced with plain instructions"
+    category: platform

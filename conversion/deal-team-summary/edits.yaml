@@ -1,0 +1,30 @@
+edits:
+  - op: deleteSection
+    file: "SKILL.md"
+    heading: "Matter context"
+    reason: "Claude Code plugin matter and context machinery has no equivalent in this application"
+    category: platform
+  - op: deleteSection
+    file: "SKILL.md"
+    heading: "Load context"
+    reason: "Claude Code plugin matter and context machinery has no equivalent in this application"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "~/.claude/plugins/config/claude-for-legal/corporate-legal/CLAUDE.md"
+    with: "the firm's house settings"
+    count: 2
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "CLAUDE.md"
+    with: "the firm's house settings"
+    count: 1
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: appendSection
+    file: "SKILL.md"
+    text: "## Jurisdiction\n\nThis workflow describes procedure, not the law of one country. Where a step depends on local law, such as who may sign, what must be filed, what a consent must contain or how long a period runs, state which jurisdiction you are applying and ask the lawyer to confirm it. Do not assume United States practice, and do not present a rule from one jurisdiction as if it were general."
+    reason: "jurisdiction-neutral workflows state that they are procedure, not one country's law"
+    category: accuracy

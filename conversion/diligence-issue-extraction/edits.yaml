@@ -1,0 +1,79 @@
+edits:
+  - op: deleteSection
+    file: "SKILL.md"
+    heading: "Matter context"
+    reason: "Claude Code plugin matter and context machinery has no equivalent in this application"
+    category: platform
+  - op: deleteSection
+    file: "SKILL.md"
+    heading: "Load context"
+    reason: "Claude Code plugin matter and context machinery has no equivalent in this application"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "~/.claude/plugins/config/claude-for-legal/corporate-legal/deals/[code]/deal-context.md"
+    with: "the deal context for this matter"
+    count: 1
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "~/.claude/plugins/config/claude-for-legal/corporate-legal/CLAUDE.md"
+    with: "the firm's house settings"
+    count: 6
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "CLAUDE.md"
+    with: "the firm's house settings"
+    count: 2
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "1. Load `the firm's house settings` + `the deal context for this matter`.\n2. Use the workflow below.\n3. Check `ai-tool-handoff` — if category is bulk and tool is configured, hand off first.\n4. Read docs, apply materiality filter, extract per category.\n5. Findings in house memo format. Hand off consents to closing checklist."
+    with: "Agree three things with the lawyer before reading anything: the diligence categories, the materiality thresholds, and the memo format. If the firm has none recorded, ask for them and keep the answers for the rest of the matter.\n\nThen work through the workflow below: inventory the data room, apply the materiality filter, extract issues by category, and write the findings in the agreed memo format. Hand any consents you find to the closing checklist."
+    count: 1
+    reason: "Claude Code command preamble replaced with plain instructions"
+    category: platform
+  - op: appendSection
+    file: "SKILL.md"
+    text: "## Jurisdiction\n\nThis workflow describes procedure, not the law of one country. Where a step depends on local law, such as who may sign, what must be filed, what a consent must contain or how long a period runs, state which jurisdiction you are applying and ask the lawyer to confirm it. Do not assume United States practice, and do not present a rule from one jurisdiction as if it were general."
+    reason: "jurisdiction-neutral workflows state that they are procedure, not one country's law"
+    category: accuracy
+  - op: replace
+    file: "SKILL.md"
+    find: "Do NOT fill the gap from web search or model knowledge without asking."
+    with: "Do NOT fill the gap from web search or model knowledge unless the lawyer agrees."
+    count: 1
+    reason: "vendor tool handoff and cross-skill reference removed"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "If VDR MCP (Box/Intralinks/Datasite) is connected, pull the index."
+    with: "If the firm has a data room connected, pull the index."
+    count: 1
+    reason: "vendor tool handoff and cross-skill reference removed"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "or the MCP tool name for citations retrieved from a legal research connector"
+    with: "or the connector name for citations retrieved from a legal research source"
+    count: 1
+    reason: "vendor tool handoff and cross-skill reference removed"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "- **To ai-tool-handoff:** If Luminance/Kira is in use per `the firm's house settings`, hand bulk contract review there. This skill handles the nuanced documents (side letters, amendments, anything the AI tool struggles with)."
+    with: "- **To a bulk review tool:** where the firm uses one, bulk clause extraction goes there. This workflow handles the nuanced documents: side letters, amendments, anything the bulk tool struggles with."
+    count: 1
+    reason: "vendor tool handoff and cross-skill reference removed"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "- It doesn't replace bulk AI review. For high-volume clause extraction, hand off to Luminance/Kira per `the firm's house settings`. This skill is for the judgment layer."
+    with: "- It doesn't replace bulk clause extraction. For high volume, hand off to whatever bulk review tool the firm uses. This workflow is for the judgment layer."
+    count: 1
+    reason: "vendor tool handoff and cross-skill reference removed"
+    category: platform
