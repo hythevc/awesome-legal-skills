@@ -1,0 +1,46 @@
+edits:
+  - op: deleteSection
+    file: "SKILL.md"
+    heading: "Matter context"
+    reason: "Claude Code plugin matter and context machinery has no equivalent in this application"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "~/.claude/plugins/config/claude-for-legal/corporate-legal/deals/[code]/closing-checklist.yaml"
+    with: "the closing checklist for this matter"
+    count: 2
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "~/.claude/plugins/config/claude-for-legal/corporate-legal/CLAUDE.md"
+    with: "the firm's house settings"
+    count: 2
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "CLAUDE.md"
+    with: "the firm's house settings"
+    count: 2
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "/corporate-legal:"
+    with: "/"
+    count: 1
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "1. Read `the closing checklist for this matter` and use the modes below.\n2. If status update provided: Mode 3 (update item).\n3. Otherwise Mode 4: blocking items, critical path, days to close."
+    with: "Read the closing checklist for this matter, then pick the mode below: initialise it from the purchase agreement, ingest new items from diligence findings, update an item's status, or report what is blocking and the critical path with days to close.\n\nIf the lawyer supplies a status update, that is a Mode 3 update."
+    count: 1
+    reason: "Claude Code command preamble replaced with plain instructions"
+    category: platform
+  - op: appendSection
+    file: "SKILL.md"
+    text: "## Jurisdiction\n\nThis workflow describes procedure, not the law of one country. Where a step depends on local law, such as who may sign, what must be filed, what a consent must contain or how long a period runs, state which jurisdiction you are applying and ask the lawyer to confirm it. Do not assume United States practice, and do not present a rule from one jurisdiction as if it were general."
+    reason: "jurisdiction-neutral workflows state that they are procedure, not one country's law"
+    category: accuracy

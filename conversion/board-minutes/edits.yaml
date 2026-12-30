@@ -1,0 +1,25 @@
+edits:
+  - op: deleteSection
+    file: "SKILL.md"
+    heading: "Matter context"
+    reason: "Claude Code plugin matter and context machinery has no equivalent in this application"
+    category: platform
+  - op: deleteSection
+    file: "SKILL.md"
+    heading: "Load context"
+    reason: "Claude Code plugin matter and context machinery has no equivalent in this application"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "~/.claude/plugins/config/claude-for-legal/corporate-legal/CLAUDE.md"
+    with: "the firm's house settings"
+    count: 6
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "/corporate-legal:"
+    with: "/"
+    count: 1
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform

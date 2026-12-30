@@ -1,0 +1,25 @@
+edits:
+  - op: deleteSection
+    file: "SKILL.md"
+    heading: "Matter context"
+    reason: "Claude Code plugin matter and context machinery has no equivalent in this application"
+    category: platform
+  - op: deleteSection
+    file: "SKILL.md"
+    heading: "Load context"
+    reason: "Claude Code plugin matter and context machinery has no equivalent in this application"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "~/.claude/plugins/config/claude-for-legal/corporate-legal/CLAUDE.md"
+    with: "the firm's house settings"
+    count: 9
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "1. Load `the firm's house settings` → Board & Secretary (consents repository, resolution language, state of incorporation, board composition).\n2. Use the workflow below.\n3. Identify the action and classify (routine / review-flag).\n4. If review-flag: show outside counsel warning and confirm before proceeding.\n5. Search consents repository for closest precedent. If no repository: use seed consents from `the firm's house settings`.\n6. Draft consent in house format using precedent as base.\n7. Output: consent draft + signatory checklist + review prompts."
+    with: "Agree the house position first: the consents repository to search, the resolution language, the state of incorporation and the board composition. If the firm has none recorded, ask.\n\nThen work through the workflow below: identify and classify the action; stop and confirm with the lawyer before proceeding where the action is a major one-off; search the consents repository for the closest precedent; draft the consent in house format on that precedent; and output the draft with a signatory checklist and review prompts. Where there is no repository, use the seed consents the firm has given you."
+    count: 1
+    reason: "Claude Code command preamble replaced with plain instructions"
+    category: platform

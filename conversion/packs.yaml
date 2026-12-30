@@ -1,0 +1,6 @@
+packs:
+  corporate-ma:
+    collection: assistant
+    title: "Corporate and M&A"
+    description: "Transaction workflows for diligence, disclosure schedules, closing, board approvals and post-closing integration. Every workflow produces drafts for lawyer review and keeps its own licence."
+    version: "1.0.0"

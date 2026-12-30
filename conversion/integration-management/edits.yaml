@@ -1,0 +1,67 @@
+edits:
+  - op: deleteSection
+    file: "SKILL.md"
+    heading: "Matter context"
+    reason: "Claude Code plugin matter and context machinery has no equivalent in this application"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "~/.claude/plugins/config/claude-for-legal/corporate-legal/deals/[code]/closing-checklist.yaml"
+    with: "the closing checklist for this matter"
+    count: 2
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "~/.claude/plugins/config/claude-for-legal/corporate-legal/deals/[code]/integration-tracker.yaml"
+    with: "the integration tracker for this matter"
+    count: 2
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "~/.claude/plugins/config/claude-for-legal/corporate-legal/deals/[code]/deal-context.md"
+    with: "the deal context for this matter"
+    count: 1
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "closing-checklist.yaml"
+    with: "the closing checklist record"
+    count: 1
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "integration-tracker.yaml"
+    with: "the integration tracker"
+    count: 2
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "deal-context.md"
+    with: "the deal context"
+    count: 3
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "/corporate-legal:"
+    with: "/"
+    count: 6
+    reason: "Claude Code plugin paths and slash-command prefixes replaced with plain prose"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "1. Load `the deal context` for deal code, target, close date, deal lead.\n2. Load `the integration tracker` if it exists (or create on --init).\n3. Use the workflow below.\n4. Route by flag:\n   - `--init`: Mode 1 — read PA, build phased workplan, consent tracker\n   - `--contracts`: Mode 2 — import contract list (repository or upload), tier and classify\n   - `--report`: Mode 3 — generate status report\n   - `--update`: Mode 4 — manual update or parse uploaded status document\n   - `--export`: Mode 5 — CSV or table export\n5. Read/write `the integration tracker for this matter`.\n6. After any write: show summary of changes and surface any new flags."
+    with: "Start from the deal context: deal code, target, close date and deal lead. Read the integration tracker if it exists, or create it when initialising.\n\nThen route by what the lawyer asks for: initialise the workplan and consent tracker from the purchase agreement; import the contract list and tier it; generate a status report; record a manual update or parse an uploaded status document; or export the tracker as a table. After any write, show a summary of changes and surface any new flags."
+    count: 1
+    reason: "Claude Code command preamble replaced with plain instructions"
+    category: platform
+  - op: appendSection
+    file: "SKILL.md"
+    text: "## Jurisdiction\n\nThis workflow describes procedure, not the law of one country. Where a step depends on local law, such as who may sign, what must be filed, what a consent must contain or how long a period runs, state which jurisdiction you are applying and ask the lawyer to confirm it. Do not assume United States practice, and do not present a rule from one jurisdiction as if it were general."
+    reason: "jurisdiction-neutral workflows state that they are procedure, not one country's law"
+    category: accuracy

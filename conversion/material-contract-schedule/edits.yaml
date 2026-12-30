@@ -1,0 +1,23 @@
+edits:
+  - op: deleteSection
+    file: "SKILL.md"
+    heading: "Matter context"
+    reason: "Claude Code plugin matter and context machinery has no equivalent in this application"
+    category: platform
+  - op: deleteSection
+    file: "SKILL.md"
+    heading: "Load context"
+    reason: "Claude Code plugin matter and context machinery has no equivalent in this application"
+    category: platform
+  - op: replace
+    file: "SKILL.md"
+    find: "1. Load purchase agreement → Material Contract definition + schedule format.\n2. Use the workflow below.\n3. Apply definition to diligence findings. Flag edge cases.\n4. Format per agreement. Consent overlay feeds closing checklist."
+    with: "Load the purchase agreement and take two things from it: the Material Contract definition and the schedule format. Then work through the workflow below: apply the definition to the diligence findings, flag the edge cases, and format the schedule as the agreement requires. The consent overlay feeds the closing checklist."
+    count: 1
+    reason: "Claude Code command preamble replaced with plain instructions"
+    category: platform
+  - op: appendSection
+    file: "SKILL.md"
+    text: "## Jurisdiction\n\nThis workflow describes procedure, not the law of one country. Where a step depends on local law, such as who may sign, what must be filed, what a consent must contain or how long a period runs, state which jurisdiction you are applying and ask the lawyer to confirm it. Do not assume United States practice, and do not present a rule from one jurisdiction as if it were general."
+    reason: "jurisdiction-neutral workflows state that they are procedure, not one country's law"
+    category: accuracy
